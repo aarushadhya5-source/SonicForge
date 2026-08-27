@@ -1,0 +1,6 @@
+{
+  "name": "SoundForge SFX Studio",
+  "description": "Free sound effect generator for content creation with pitch modulation, ADSR duration control, layered ambient textures, and multi-format WAV/MP3 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
